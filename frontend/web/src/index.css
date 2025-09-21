@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* CSS Custom Properties for Green Palette */
+:root {
+  --color-primary: #2E7D32;
+  --color-secondary: #66BB6A;
+  --color-button: #43A047;
+  --color-button-hover: #388E3C;
+  --color-title: #1B5E20;
+  --color-body: #374151;
+  --color-bg-light: #F0FDF4;
+}
+
+/* Basic base styles compatible with Tailwind v3 */
+@layer base {
+  * {
+    @apply border-slate-200;
+  }
+
+  body {
+    @apply bg-white text-body antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply text-title;
+  }
+}
+
+/* Custom utility classes for the green palette */
+@layer utilities {
+  .text-primary {
+    color: var(--color-primary);
+  }
+
+  .text-secondary {
+    color: var(--color-secondary);
+  }
+
+  .text-title {
+    color: var(--color-title);
+  }
+
+  .text-body {
+    color: var(--color-body);
+  }
+
+  .bg-primary {
+    background-color: var(--color-primary);
+  }
+
+  .bg-secondary {
+    background-color: var(--color-secondary);
+  }
+
+  .bg-button {
+    background-color: var(--color-button);
+  }
+
+  .bg-button:hover {
+    background-color: var(--color-button-hover);
+  }
+
+  .bg-light {
+    background-color: var(--color-bg-light);
+  }
+
+  .border-primary {
+    border-color: var(--color-primary);
+  }
+
+  .border-secondary {
+    border-color: var(--color-secondary);
+  }
+}
